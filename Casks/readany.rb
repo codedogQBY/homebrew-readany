@@ -1,13 +1,13 @@
 cask "readany" do
-  version "1.3.2"
+  version "1.3.3"
 
   on_arm do
-    sha256 "3f3bbacb32170b6ed5900d75dcd6a4c0947d94bd99b4b9e7991ededdd71be4b0"
+    sha256 "ce1c427543da7f815ae666dfc55bd8f351c4d4a54a3a9177dba95490a6bd64b0"
     url "https://github.com/codedogQBY/ReadAny/releases/download/v#{version}/ReadAny_aarch64.app.tar.gz"
   end
 
   on_intel do
-    sha256 "24e1d4a8b5a780a52124531d8872381861a386bcbfa35ebf0972c81debbb958d"
+    sha256 "e245f405a13525012faeabc5f7a3cfd5759b91831e35e3513c81d404c68cb95e"
     url "https://github.com/codedogQBY/ReadAny/releases/download/v#{version}/ReadAny_x64.app.tar.gz"
   end
 
